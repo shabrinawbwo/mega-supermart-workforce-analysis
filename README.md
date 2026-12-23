@@ -77,7 +77,7 @@ See [reproduction steps](docs/reproduce.md).
 - Report: [`reports/Shabrina_Wibowo_Task1_EDA_Report.pdf`](reports/Shabrina_Wibowo_Task1_EDA_Report.pdf)
 - SQL: [`sql/`](sql/) (scripts 01 to 04)
 - Dashboard: [Tableau Public](https://public.tableau.com/views/Shabrina_Task1_DashboardWorkforcePerformanceandAbsenteeism/Dashboard1)
-- Raw data is not publicly available. See [`data/README.md`](data/README.md).
+- Raw data is not publicly available. See [`data/README.md`](mnt_user-data_outputs_task1-repo_data_README.md).
 
 ## What I improved after feedback
 I did not retain written feedback for this task, so I make no claim about mentor comments. These are revisions I made during my own review:
