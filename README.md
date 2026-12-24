@@ -74,7 +74,7 @@ These are proposed actions, not achieved results.
 
 ## How to reproduce or review
 See [reproduction steps](reproduce.md).
-- Report: [`reports/Task 1_Report`](reports/Shabrina_Wibowo_Task1_EDA_Report.pdf)
+- Report: [`reports/Task 1_Report`](shabrina_report_task_1.pdf)
 - SQL: [`sql/importing`](1_import_data.sql ) 
 [`sql/preparation`](2_quality_&_cleaning.sql) 
 [`sql/analysis`](3_analysis.sql) 
