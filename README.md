@@ -73,9 +73,13 @@ These are proposed actions, not achieved results.
 - This is an individual project; no teammates contributed.
 
 ## How to reproduce or review
-See [reproduction steps](docs/reproduce.md).
-- Report: [`reports/Shabrina_Wibowo_Task1_EDA_Report.pdf`](reports/Shabrina_Wibowo_Task1_EDA_Report.pdf)
-- SQL: [`sql/`](sql/) (scripts 01 to 04)
+See [reproduction steps](reproduce.md).
+- Report: [`reports/Task 1_Report`](reports/Shabrina_Wibowo_Task1_EDA_Report.pdf)
+- SQL: [`sql/importing`](1_import_data.sql ) 
+[`sql/preparation`](2_quality_&_cleaning.sql) 
+[`sql/analysis`](3_analysis.sql) 
+[`sql/reconciliation`](4_reconciliation.sql) 
+(scripts 01 to 04)
 - Dashboard: [Tableau Public](https://public.tableau.com/views/Shabrina_Task1_DashboardWorkforcePerformanceandAbsenteeism/Dashboard1)
 - Raw data is not publicly available. See [`data/README.md`](mnt_user-data_outputs_task1-repo_data_README.md).
 
